@@ -404,7 +404,12 @@ function appendMultiItems(game, itemsPerRow) {
   wrapper.className = "game-multi-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl;
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
@@ -444,7 +449,12 @@ function appendStarsItems(game, itemsPerRow) {
   wrapper.className = "game-stars-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl2 = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl2;
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl2);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
@@ -496,7 +506,12 @@ function appendLikesItems(game, itemsPerRow) {
   wrapper.className = "game-likes-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl6 = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl6;
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl6);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
@@ -544,7 +559,12 @@ function appendNamesItems(game, itemsPerRow) {
   wrapper.className = "game-names-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl3 = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl3;
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl3);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
@@ -635,8 +655,13 @@ function appendHclksItems(game, ctaText) {
   wrapper.className = "game-hclks-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl4 = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl4;
   link.className = "game-hclks-link";
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl4);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
@@ -679,8 +704,13 @@ function appendCardsItems(game, itemsPerRow) {
   wrapper.className = "game-cards-item";
 
   const link = document.createElement("a");
-  link.href = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  const detailUrl5 = `detail/index.html?name=${encodeURIComponent(game.name)}&icon=${encodeURIComponent(game.icon)}&path=${encodeURIComponent(window.location.origin + game.url)}`;
+  link.href = detailUrl5;
   link.className = "game-cards-link";
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    navigateWithInterstitial(detailUrl5);
+  });
 
   const img = document.createElement("img");
   img.loading = "lazy";
