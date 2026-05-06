@@ -408,7 +408,7 @@ function appendMultiItems(game, itemsPerRow) {
   link.href = detailUrl;
   link.addEventListener('click', function(e) {
     e.preventDefault();
-    navigateWithInterstitial(detailUrl);
+    window.location.href = detailUrl;
   });
 
   const img = document.createElement("img");

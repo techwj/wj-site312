@@ -77,8 +77,9 @@ window.addEventListener('DOMContentLoaded', () => {
     const targetUrl = nextGameUrl || gamePath;
     if (targetUrl) {
       const iframe = document.getElementById('play-frame');
-      iframe.src = targetUrl;
-      document.getElementById('play-section').style.height = '100vh';
+      const playSection = document.getElementById('play-section');
+      if (iframe) iframe.src = targetUrl;
+      if (playSection) playSection.style.height = '100vh';
     }
   });
 
